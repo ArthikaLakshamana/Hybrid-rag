@@ -1,0 +1,9 @@
+pymupdf
+langchain-text-splitters
+sentence-transformers
+qdrant-client
+ollama
+python-dotenv
+streamlit
+pytest
+rank-bm25
